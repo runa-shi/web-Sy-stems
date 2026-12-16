@@ -1,0 +1,110 @@
+* {box-sizing: border-box;}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #2b4241;
+    background-color: #eed7d7;
+    margin: 0;
+
+}
+
+header {
+    background-color: #5c3b40;
+    color: #fff;
+    padding: 24px;
+
+}
+.radial-btn {
+  display: inline-block;      
+  text-decoration: none;     
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #5c3b40;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.radial-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(77, 24, 38, 0.4);
+}
+
+h2 {    
+    color: #1a1b3a;
+    font-size: 1.5rem;    
+}   
+
+main {
+    max-width: 700px;  
+    margin: 24px auto;
+    padding: 0 16px; 
+    font-family: bold sans-serif;
+}
+
+section {
+    background-color: #b9a09d;
+    border: 10px solid #a58585;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 16px;
+}
+
+img {
+    display: block;
+    margin-inline: auto;
+    max-width: 100%;
+    height: auto;
+}
+
+label {
+    display: block;
+    margin-top: 8px;
+    font-weight: bold;
+}
+input[type="text"], input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #8a8fa8;
+    border-radius: 4px;
+}
+
+fieldset label {
+    display: inline-block;
+    margin-right: 16px;
+}
+
+nav {
+    display: flex;
+    gap: 50px ;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible, button:focus-visible,input:focus-visible {
+    outline: 3px solid #d9620a;
+    outline-offset: 2px;
+}
+
+section {
+    box-shadow: 0 2px 8px rgba (0,0,0,0.06);
+}
+
+footer {
+    background-color: #5c3b40;
+    color: #fff;
+    text-align: center;
+    padding: 16px;
+}
